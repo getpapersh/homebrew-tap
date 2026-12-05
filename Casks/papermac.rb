@@ -1,6 +1,6 @@
 cask "papermac" do
-  version "27.0.0-beta.14"
-  sha256 "11bc19a555e0d09303dfb145e357cd6d0ab4a717f7151ccb994d6c3ba62bf3b7"
+  version "27.0.0-beta.15"
+  sha256 "b86a22146b991fb48074f7a11eaed436ff73d0ab3f915acdfcde67a6e1afc65b"
 
   url "https://getpaper.sh/mac/get/PaperMac-#{version}.dmg?ref=brew"
   name "PaperMac"
