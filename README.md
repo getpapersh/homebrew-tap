@@ -12,6 +12,8 @@ The cask links the `papermac` command-line tool into `$(brew --prefix)/bin`, so 
 
 PaperMac updates itself with Sparkle (`auto_updates true`), so `brew upgrade` leaves it alone unless you pass `--greedy`.
 
+If Homebrew refuses `brew upgrade --cask papermac` with an untrusted-tap error, run `brew reinstall --cask getpapersh/tap/papermac` once. It trusts the cask, and the short name works again afterwards.
+
 If you installed PaperMac with `curl -fsSL https://getpaper.sh/install | sh`, don't also install it with Homebrew; Homebrew refuses an existing app unless you pass `--adopt`.
 
 Uninstall: `brew uninstall --zap --cask papermac` (`--zap` also removes PaperMac's settings).
