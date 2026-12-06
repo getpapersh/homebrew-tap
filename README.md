@@ -3,15 +3,16 @@
 Homebrew casks for [Paper](https://getpaper.sh).
 
 ```sh
-brew tap getpapersh/tap
-brew install --cask papermac
+brew install --cask getpapersh/tap/papermac
 ```
 
-Homebrew 7 asks you to tap a third-party tap explicitly before installing from it, so the `brew tap` line is needed once.
+Use the full name. Current Homebrew refuses to load a third-party cask unless you trust the cask or its tap, and `brew tap` alone trusts neither. Installing by full name taps the repository and trusts the cask in one step.
 
 The cask links the `papermac` command-line tool into `$(brew --prefix)/bin`, so `papermac` runs by name after install.
 
 PaperMac updates itself with Sparkle (`auto_updates true`), so `brew upgrade` leaves it alone unless you pass `--greedy`.
+
+If Homebrew refuses `brew upgrade --cask papermac` with an untrusted-tap error, run `brew reinstall --cask getpapersh/tap/papermac` once. It trusts the cask, and the short name works again afterwards.
 
 If you installed PaperMac with `curl -fsSL https://getpaper.sh/install | sh`, don't also install it with Homebrew; Homebrew refuses an existing app unless you pass `--adopt`.
 
