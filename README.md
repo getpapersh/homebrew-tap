@@ -3,11 +3,10 @@
 Homebrew casks for [Paper](https://getpaper.sh).
 
 ```sh
-brew tap getpapersh/tap
-brew install --cask papermac
+brew install --cask getpapersh/tap/papermac
 ```
 
-Homebrew 7 asks you to tap a third-party tap explicitly before installing from it, so the `brew tap` line is needed once.
+Use the full name. Current Homebrew refuses to load a cask from a third-party tap you haven't trusted, and `brew tap` alone doesn't trust it. Installing by full name taps the repository and trusts the cask in one step.
 
 The cask links the `papermac` command-line tool into `$(brew --prefix)/bin`, so `papermac` runs by name after install.
 
